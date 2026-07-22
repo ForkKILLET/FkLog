@@ -1,34 +1,64 @@
 {
+  "version": 1,
+  "blog": {
+    "title": "ForkKILLET's Blog"
+  },
   "posts": [
     {
-      "file": "life/hello-world.md",
+      "id": "life/hello-world.md",
+      "route": {
+        "path": "life/hello-world.md"
+      },
       "title": "Hello World",
       "summary": "Albaz 的第一篇文章",
       "createdAt": "2025-11-10T11:59:04.841Z",
       "updatedAt": "2025-11-10T11:59:04.841Z",
       "tags": [
-        "meta", "life", "albaz"
-      ]
+        "meta",
+        "life",
+        "albaz"
+      ],
+      "content": {
+        "path": "life/hello-world.md",
+        "mediaType": "text/markdown"
+      }
     },
     {
-      "file": "life/friends.html",
+      "id": "life/friends.html",
+      "route": {
+        "path": "life/friends.html"
+      },
       "title": "友情链接",
       "summary": "",
       "createdAt": "2025-05-06T00:35:48.000Z",
       "updatedAt": "2025-11-11T04:17:49.431Z",
       "tags": [
-        "meta", "life"
-      ]
+        "meta",
+        "life"
+      ],
+      "content": {
+        "path": "life/friends.html",
+        "mediaType": "text/html"
+      }
     },
     {
-      "file": "project/albaz.md",
+      "id": "project/albaz.md",
+      "route": {
+        "path": "project/albaz.md"
+      },
       "title": "Albaz",
       "summary": "介绍 Albaz 博客框架",
       "createdAt": "2025-11-11T05:07:42.339Z",
       "updatedAt": "2025-11-11T05:07:42.339Z",
       "tags": [
-        "project", "albaz", "frontend"
-      ]
+        "project",
+        "albaz",
+        "frontend"
+      ],
+      "content": {
+        "path": "project/albaz.md",
+        "mediaType": "text/markdown"
+      }
     }
   ]
 }
