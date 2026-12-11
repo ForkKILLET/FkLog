@@ -85,6 +85,26 @@
         "mediaType": "text/markdown",
         "revision": "sha256:f22cc8bf1d964d615979093eb08dcce488b1334a51c8af4eff87a18bb6bfc3d9"
       }
+    },
+    {
+      "id": "30dd9cbc-872c-4c2c-a0db-a7ef061a2abe",
+      "route": {
+        "path": "project/stronghold-protocol.md"
+      },
+      "title": "Stronghold Protocol",
+      "summary": "卫戍协议在线版开发和维护日志",
+      "createdAt": "2026-12-11T09:43:58.480Z",
+      "updatedAt": "2026-12-11T09:43:58.480Z",
+      "tags": [
+        "dev",
+        "game",
+        "stronghold-protocol"
+      ],
+      "content": {
+        "path": "project/stronghold-protocol.md",
+        "mediaType": "text/markdown",
+        "revision": "sha256:a723948ce6f84ef59cc15d29de47bfa0c07d49a877c28f6ec050410aebe64530"
+      }
     }
   ]
 }
