@@ -1,18 +1,21 @@
 {
   "version": 1,
   "blog": {
-    "title": "ForkKILLET's Blog"
+    "title": "ForkKILLET's Blog",
+    "footer": {
+      "html": "沪ICP备2026033473"
+    }
   },
   "posts": [
     {
-      "id": "life/hello-world.md",
+      "id": "9cc4610d-1146-477f-a1ea-359eb0d1603d",
       "route": {
         "path": "life/hello-world.md"
       },
       "title": "Hello World",
-      "summary": "Albaz 的第一篇文章",
+      "summary": "在你的回合开始时，增加一张随机普通牌到你的手牌。",
       "createdAt": "2025-11-10T11:59:04.841Z",
-      "updatedAt": "2025-11-10T11:59:04.841Z",
+      "updatedAt": "2026-07-29T21:41:07.413Z",
       "tags": [
         "meta",
         "life",
@@ -20,36 +23,38 @@
       ],
       "content": {
         "path": "life/hello-world.md",
-        "mediaType": "text/markdown"
+        "mediaType": "text/markdown",
+        "revision": "sha256:b98c4ebe66d8cbd4b6fd5f90de099d774dd70afc0f912f6310485e4424da1029"
       }
     },
     {
-      "id": "life/friends.html",
+      "id": "51253c0b-2d45-4e38-9b83-64ed58e7776e",
       "route": {
         "path": "life/friends.html"
       },
       "title": "友情链接",
-      "summary": "",
+      "summary": ">_<",
       "createdAt": "2025-05-06T00:35:48.000Z",
-      "updatedAt": "2025-11-11T04:17:49.431Z",
+      "updatedAt": "2026-07-29T20:49:09.356Z",
       "tags": [
         "meta",
         "life"
       ],
       "content": {
         "path": "life/friends.html",
-        "mediaType": "text/html"
+        "mediaType": "text/html",
+        "revision": "sha256:878539779fdcdac93a22d9689103d98b01c770472a51ca897c99813884f414d2"
       }
     },
     {
-      "id": "project/albaz.md",
+      "id": "43022bbf-19d7-416a-b446-25569642b213",
       "route": {
         "path": "project/albaz.md"
       },
       "title": "Albaz",
       "summary": "介绍 Albaz 博客框架",
       "createdAt": "2025-11-11T05:07:42.339Z",
-      "updatedAt": "2025-11-11T05:07:42.339Z",
+      "updatedAt": "2026-07-27T19:34:05.841Z",
       "tags": [
         "project",
         "albaz",
@@ -57,7 +62,28 @@
       ],
       "content": {
         "path": "project/albaz.md",
-        "mediaType": "text/markdown"
+        "mediaType": "text/markdown",
+        "revision": "sha256:d4a1ba1d8a1b3752a0da3dd09aa0ab92fb2fcd255d47b4572582f89c7ea5aa26"
+      }
+    },
+    {
+      "id": "857d62aa-47c3-482a-bcee-0438ac8e4d40",
+      "route": {
+        "path": "project/5dcol.md"
+      },
+      "title": "5D Chess Online",
+      "summary": "5DCOL 介绍和开发日志",
+      "createdAt": "2026-07-27T20:15:21.641Z",
+      "updatedAt": "2026-12-11T05:11:24.282Z",
+      "tags": [
+        "dev",
+        "game",
+        "5dc"
+      ],
+      "content": {
+        "path": "project/5dcol.md",
+        "mediaType": "text/markdown",
+        "revision": "sha256:f22cc8bf1d964d615979093eb08dcce488b1334a51c8af4eff87a18bb6bfc3d9"
       }
     }
   ]
