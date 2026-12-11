@@ -1,20 +1,23 @@
 #import "arr.typ"
 
 // Arithmetic
-#let pm = $plus.minus$
-#let ee = $upright(e)$
+#let pm = math.plus.minus
+#let mp = math.minus.plus
+#let ee = math.upright("e")
 
 // Function
-#let dom = $op("dom")$
+#let dom = math.op("dom")
 
 // Vector
-#let ve(x) = $bold(#x)$
+#let ve = math.bold
 #let angleof(x, y) = $angle.l #x, #y angle.r$
-#let Proj = $op("Proj")$
+#let Proj = math.op("Proj")
 
 // Differential
-#let de = $Δ$
-#let par = $partial$
+#let De = math.Delta
+#let de = math.delta
+#let par = math.partial
+#let ddot = math.dot.double
 
 #let pretty-pow(base, deg) = {
   if (deg == 1) {
@@ -26,20 +29,47 @@
 }
 
 #let opop(op) = (fun, ..vars) => {
-  let vars = vars.pos()
-  if (vars.len() == 0) {
-    return $#op / (#op #fun)$
+  let deg-total = 0
+  let base0 = none
+  let deg0 = 0
+  let terms = ()
+
+  vars = vars.pos()
+
+  if vars.len() == 0 {
+    vars.push($fun$)
+    fun = ""
   }
-  let tot_deg = vars.len()
-  let numer = $#pretty-pow(op, tot_deg) fun$
-  let denom = arr.aggregate(vars)
-    .map(((var, deg)) => $op #pretty-pow(var, deg)$)
-    .join("")
-  return $#numer / #denom$
+
+  for var in vars {
+    let (base, deg) = if type(var) == content and var.has("t") and var.has("base") {
+      (var.base, int(var.t.text))
+    }
+    else {
+      (var, 1)
+    }
+
+    deg-total += deg
+
+    if base0 != base and base0 != none {
+      terms.push($op #pretty-pow(base0, deg0)$)
+      deg0 = 0
+    }
+
+    base0 = base
+    deg0 = deg
+  }
+  if base0 != none {
+    terms.push($op #pretty-pow(base0, deg0)$)
+  }
+
+  let numer = $#pretty-pow(op, deg-total) fun$
+  let denom = terms.join("")
+  return $numer / denom$
 }
 
-#let dd = opop($dif$)
-#let pp = opop($par$)
+#let dd = opop(math.dif)
+#let pp = opop(math.partial)
 
 // Integral
 #let int = $integral$
@@ -56,6 +86,9 @@
 #let ii = $upright(i)$
 #let jj = $upright(j)$
 #let kk = $upright(k)$
+#let vi = $bold(i)$
+#let vj = $bold(j)$
+#let vk = $bold(k)$
 
 // Matrix
 #let matdet(..rows) = {
@@ -69,9 +102,13 @@
   )
 }
 
+#let bmat = math.mat.with(delim: ("[", "]"))
+
+#let TT = $sans(upright(T))$
+
 // Display
-#let dcases(children) = {
-  math.cases(math.display(children))
+#let dcases(..children) = {
+  math.cases(..children.pos().map(math.display))
 }
 
 #let at(expr, vals, sup: none) = $lr(#expr |)_#vals^#sup$
@@ -90,3 +127,15 @@
 
 #let implies = $arrow.r.double$
 #let notimplies = $arrow.r.double.not$
+
+#let nin = $in.not$
+
+// Physics
+#let unit(text) = $#h(4pt, weak: true) upright(#text)$
+#let x10(exp) = $times 10^(#exp)$
+
+#let hbar = sym.planck
+
+// Typography
+#let hr = line(length: 100%)
+#let comment(content) = text(eastern, [#math.quad (#content)])

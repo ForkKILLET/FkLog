@@ -412,7 +412,7 @@ $
 
 $ q &= C u \
   i &= dd(q, t) = C dd(u, t) \
-  de u &= int dif u = 1/C int i dif t = (de q) / c
+  De u &= int dif u = 1/C int i dif t = (De q) / c
 $
 
 === 电容的功率、功
@@ -421,7 +421,7 @@ $ p &= u i \
   &= C u dd(u, t) \
   W &= int p dif t \
   &= int C u dif u \
-  &= de (1/2 C u^2)
+  &= De (1/2 C u^2)
 $
 
 这表明，对恒等的电容，电压增大即充电时吸收能量，电压减小即放电时放出能量
@@ -440,7 +440,7 @@ $ Ψ = N Φ $
 
 $ Ψ &= L i \
   u &= dd(Ψ, t) = L dd(i, t) \
-  de i &= int dif i = 1/L int u dif t = (de Ψ) / L
+  De i &= int dif i = 1/L int u dif t = (De Ψ) / L
 $
 
 电感电压的符号问题：$u = dd(Ψ, t)$ 是电压降，与感应电动势 $cal(E) = - dd(Ψ, t)$ 符号相反
@@ -452,7 +452,7 @@ $ p &= u i \
 
   W &= int p dif t \
   &= int L i dif i \
-  &= de (1/2 L i^2)
+  &= De (1/2 L i^2)
 $
 
 这表明，对恒等的电感，电流增大即磁场能增大时吸收能量，电流减小即磁场能减小时放出能量
@@ -461,8 +461,8 @@ $
 
 === 电容串联
 
-$  de u_i &= (int i dif t) / C_i \
-  de u &= sum de u_i = (sum 1/C_i ) int i dif t \
+$  De u_i &= (int i dif t) / C_i \
+  De u &= sum De u_i = (sum 1/C_i ) int i dif t \
   &= (int i dif t) / C_"eq" \
   1/C_"eq" &= sum 1/C_i
 $
@@ -485,8 +485,8 @@ $
 
 === 电感并联
 
-$ de i_i &= 1/L_i int u dif t \
-  de i &= sum de i_i = (sum 1/L_i) int u dif t \
+$ De i_i &= 1/L_i int u dif t \
+  De i &= sum De i_i = (sum 1/L_i) int u dif t \
   &= 1/L_"eq" int u dif t \
   1/L_"eq" &= sum 1/L_i
 $
@@ -691,7 +691,7 @@ $ u_C = U_"S" + (U_0 - U_"S") e^(- t / τ) $
 
   $"全响应" = "特解" + "通解"$
 
-  $ u_C = U_"S" - de U e^(- t / τ) quad (de U = U_"S" - U_0) $
+  $ u_C = U_"S" - De U e^(- t / τ) quad (De U = U_"S" - U_0) $
 
 - $"全响应" = "零输入响应" + "零状态响应"$
 

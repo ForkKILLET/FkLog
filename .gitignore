@@ -9,8 +9,11 @@
 !project
 !life
 !snippets
-!ros
+!robotics
 !typst
+!control
+!dsp
+!sensor
 
 *.pdf
 *.zip

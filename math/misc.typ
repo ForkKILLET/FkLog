@@ -1,5 +1,5 @@
 #set page(margin: 1cm, paper: "iso-b5", numbering: "1")
-#set text(font: "Microsoft YaHei", lang: "zh")
+#set text(font: "Sarasa Mono SC", lang: "zh")
 #show math.equation.where(block: true): el => [
     #block(width: 100%, inset: 0em, [
         #set align(center)
