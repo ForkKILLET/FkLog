@@ -94,16 +94,17 @@
       "title": "Stronghold Protocol",
       "summary": "卫戍协议在线版开发和维护日志",
       "createdAt": "2026-12-11T09:43:58.480Z",
-      "updatedAt": "2026-12-11T09:43:58.480Z",
+      "updatedAt": "2026-12-12T18:08:54.832Z",
       "tags": [
         "dev",
         "game",
-        "stronghold-protocol"
+        "stronghold-protocol",
+        "arknights"
       ],
       "content": {
         "path": "project/stronghold-protocol.md",
         "mediaType": "text/markdown",
-        "revision": "sha256:a723948ce6f84ef59cc15d29de47bfa0c07d49a877c28f6ec050410aebe64530"
+        "revision": "sha256:d8de4908f73520be747ca100c43083cac8ebd8e0f1cd9da77702a056a668ebeb"
       }
     }
   ]

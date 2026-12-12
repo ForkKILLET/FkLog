@@ -1,10 +1,10 @@
 # Stronghold Protocol
 
-我正在开发和维护 Stronghold Protocol（明日方舟卫戍协议在线版）的一个分支，目前持续跟进官服三期下半的内容。
+我正在开发和维护 Stronghold Protocol（明日方舟卫戍协议在线版，我有时叫它“民卫”）的一个分支，目前持续跟进官服三期下半的内容。
 
 - GitHub: [ForkKILLET/Stronghold-Protocol](//github.com/ForkKILLET/Stronghold-Protocol)
 - 上游：[sganggs/Stronghold-Protocol](//github.com/sganggs/Stronghold-Protocol/)
-- 在线体验：[//sp.icelava.top]
+- 在线体验：[sp.icelava.top](//sp.icelava.top)
 
 ## 本分支的特有功能
 
