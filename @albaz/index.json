@@ -106,6 +106,35 @@
         "mediaType": "text/markdown",
         "revision": "sha256:d8de4908f73520be747ca100c43083cac8ebd8e0f1cd9da77702a056a668ebeb"
       }
+    },
+    {
+      "id": "25ccbe69-c13d-4b12-aec9-192b5aefe51a",
+      "route": {
+        "path": "dsp/1.typ"
+      },
+      "title": "数字信号处理笔记 第一章",
+      "summary": "",
+      "createdAt": "2026-12-13T06:46:33.367Z",
+      "updatedAt": "2026-12-13T09:20:06.241Z",
+      "tags": [
+        "note",
+        "dsp"
+      ],
+      "content": {
+        "path": "dsp/1.typ",
+        "mediaType": "text/typst",
+        "revision": "sha256:f22cb2f6fea0eba3780abc5f95edb1ea3fe7b94617d58e859fcc615eaa1b6f08",
+        "dependencies": [
+          {
+            "path": "typst/arr.typ",
+            "source": "auto"
+          },
+          {
+            "path": "typst/basic.typ",
+            "source": "auto"
+          }
+        ]
+      }
     }
   ]
 }

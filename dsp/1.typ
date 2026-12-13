@@ -209,11 +209,11 @@ $ T[a x_1 + b x_2] = a T[x_1] + b T[x_2] $
 
 $ T[x(dot - k)](n) = T[x](n - k) $
 
-其中 $x(dot - k) := (n mapsto x(n - k))$.
+其中 $x(dot - k) := n mapsto x(n - k)$.
 
 定义时移算子 $S_k$：
 
-$ S_k[x](n) := x(n - k) $
+$ S_k [x](n) := x(n - k) $
 
 则时不变性可以等价地描述为
 
