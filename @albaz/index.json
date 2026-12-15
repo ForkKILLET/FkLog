@@ -2,6 +2,7 @@
   "version": 1,
   "blog": {
     "title": "ForkKILLET's Blog",
+    "favicon": "logo/icelava.jpg",
     "footer": {
       "html": "沪ICP备2026033473"
     }
